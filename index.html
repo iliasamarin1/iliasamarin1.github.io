@@ -98,6 +98,11 @@ figcaption{margin-top:10px}
 .textbtn{font:400 14px/1 var(--sans);background:none;border:0;padding:0;color:var(--ink-2);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
 .textbtn:hover{color:var(--ink);text-decoration-color:var(--ink)}
 
+/* moped project */
+.sav .ba{display:flex;gap:clamp(8px,1.6vw,18px);align-items:flex-start}
+.sav .modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.6vw,18px);margin-top:clamp(12px,2vw,20px)}
+.sav img{width:100%;border-radius:6px;border:1px solid var(--rule);margin-top:6px}
+.sav .ba>div,.sav .modes>div{min-width:0}
 /* other work */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,6vw,64px) clamp(20px,3vw,32px);margin-bottom:clamp(80px,12vw,140px)}
 .grid .plate{height:clamp(260px,30vw,360px);display:flex;align-items:flex-end;gap:12px}
@@ -177,8 +182,18 @@ figcaption{margin-top:10px}
 
   <article class="proj">
     <figure>
-      <div class="plate"><img src="img/sav-moped.jpg?v=1" alt="Cardboard steering wheel with a docked phone, the rider's road view showing a red Take over now alert, and the phone screen turning red" style="width:100%;border-radius:6px"></div>
-      <figcaption class="small">The takeover moment: our cardboard wheel, the rider's road view, and the phone docked in the wheel.</figcaption>
+      <div class="plate sav">
+        <div class="ba">
+          <div style="flex:.75"><span class="small">Before</span><img src="img/sav-before.jpg?v=1" alt="Whiteboard sketch of the handoff screen where the word Auto is half erased into Manual" loading="lazy"></div>
+          <div style="flex:1.777"><span class="small">After</span><img src="img/sav-after.jpg?v=1" alt="Rider's road view with a red Take over now banner, a red frame around the view and an outlined road barrier" loading="lazy"></div>
+        </div>
+        <div class="modes">
+          <div><span class="small">Manual</span><img src="img/sav-manual.jpg?v=1" alt="Manual mode: gold turn arrows and a Manual label" loading="lazy"></div>
+          <div><span class="small">Self-drive</span><img src="img/sav-auto.jpg?v=1" alt="Self-drive mode: blue turn arrows and a Self driving label" loading="lazy"></div>
+          <div><span class="small">Take over</span><img src="img/sav-take.jpg?v=1" alt="Take over: red alert and red frame" loading="lazy"></div>
+        </div>
+      </div>
+      <figcaption class="small">Top: the handoff went from a half-erased word on our paper sketch to a red alert with a countdown and a beep. Bottom: the 3 modes, each with one color.</figcaption>
     </figure>
     <div class="col">
       <h2>A moped that drives itself, until it can't</h2>
